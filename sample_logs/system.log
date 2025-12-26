@@ -1,0 +1,5 @@
+2025-09-01 10:00:01 INFO System started
+2025-09-01 10:05:10 INFO User login successful
+2025-09-01 10:10:45 WARNING Disk usage high
+2025-09-01 10:20:00 INFO File accessed
+2025-09-01 10:50:30 ERROR Unauthorized access attempt

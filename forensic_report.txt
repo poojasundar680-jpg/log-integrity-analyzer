@@ -1,0 +1,7 @@
+FORENSIC LOG ANALYSIS REPORT
+========================================
+
+Total Log Entries: 5
+
+Detected Anomalies:
+2025-09-01 10:50:30 ERROR Unauthorized access attempt
